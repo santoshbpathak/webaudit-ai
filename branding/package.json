@@ -12,8 +12,8 @@
   "devDependencies": {
     "@fontsource/inter": "5.3.0",
     "@fontsource/jetbrains-mono": "5.3.0",
-    "opentype.js": "2.0.0",
-    "playwright": "1.65.0",
-    "lucide-static": "1.71.0"
+    "opentype.js": "2.0.2",
+    "playwright": "1.66.1",
+    "lucide-static": "1.96.0"
   }
 }
